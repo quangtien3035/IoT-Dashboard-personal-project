@@ -1,0 +1,84 @@
+2026-12-27 22:10:23,148 INFO data: Đã cập nhật dữ liệu: {'temperature': 25.5, 'humidity': 55.0, 'wind': 12.7, 'pm25': 29.2}
+2026-12-27 22:10:23,154 INFO data: Đã cập nhật dữ liệu: {'temperature': 25.5, 'humidity': 55.0, 'wind': 12.7, 'pm25': 29.2}
+2026-12-27 22:10:36,186 INFO ai: temperature: MAE=0.67 RMSE=0.86 baseline=2.42
+2026-12-27 22:10:43,208 INFO ai: humidity: MAE=4.91 RMSE=6.61 baseline=10.81
+2026-12-27 22:10:47,214 INFO ai: pm25: MAE=6.34 RMSE=9.94 baseline=7.99
+2026-12-28 07:40:16,685 INFO data: Đã cập nhật dữ liệu: {'temperature': 22.4, 'humidity': 66.0, 'wind': 6.9, 'pm25': 25.7}
+2026-12-28 07:41:37,478 INFO devices: light.on = True
+2026-12-28 07:41:37,963 INFO data: Đã cập nhật dữ liệu: {'temperature': 22.4, 'humidity': 66.0, 'wind': 6.9, 'pm25': 25.7}
+2026-12-28 07:41:41,361 INFO devices: fan.on = True
+2026-12-28 07:41:42,069 INFO devices: heater.on = True
+2026-12-28 07:41:44,706 INFO devices: fan.speed = 0
+2026-12-28 11:54:27,302 INFO data: Đã cập nhật dữ liệu: {'temperature': 30.1, 'humidity': 50.0, 'wind': 5.7, 'pm25': 30.6}
+2026-12-28 11:54:34,735 INFO ai: temperature: MAE=0.67 RMSE=0.86 baseline=2.42
+2026-12-28 11:54:34,745 INFO ai: humidity: MAE=4.91 RMSE=6.61 baseline=10.81
+2026-12-28 11:54:34,755 INFO ai: pm25: MAE=6.34 RMSE=9.94 baseline=7.99
+2026-12-28 11:57:44,454 INFO data: Đã cập nhật dữ liệu: {'temperature': 30.1, 'humidity': 50.0, 'wind': 5.7, 'pm25': 30.6}
+2026-12-28 12:49:59,201 INFO data: Đã cập nhật dữ liệu: {'temperature': 31.1, 'humidity': 48.0, 'wind': 5.2, 'pm25': 30.5}
+2026-12-28 12:52:37,416 INFO data: Đã cập nhật dữ liệu: {'temperature': 31.1, 'humidity': 48.0, 'wind': 5.2, 'pm25': 30.5}
+2026-12-28 12:53:04,377 INFO data: Đã cập nhật dữ liệu: {'temperature': 31.1, 'humidity': 48.0, 'wind': 5.2, 'pm25': 30.5}
+2026-12-28 12:54:23,542 INFO data: Đã cập nhật dữ liệu: {'temperature': 31.1, 'humidity': 48.0, 'wind': 5.2, 'pm25': 30.5}
+2026-12-28 12:54:26,509 INFO ai: temperature: MAE=0.67 RMSE=0.86 baseline=2.42
+2026-12-28 12:54:26,519 INFO ai: humidity: MAE=4.91 RMSE=6.61 baseline=10.81
+2026-12-28 12:54:26,530 INFO ai: pm25: MAE=6.34 RMSE=9.94 baseline=7.99
+2026-12-28 12:54:31,186 INFO devices: light.on = True
+2026-12-28 12:54:31,447 INFO devices: light.on = False
+2026-12-28 12:54:31,796 INFO devices: light.on = True
+2026-12-28 12:54:32,600 INFO devices: light.brightness = 69
+2026-12-28 12:54:32,610 INFO devices: light.brightness = 68
+2026-12-28 12:54:32,620 INFO devices: light.brightness = 67
+2026-12-28 12:54:32,662 INFO devices: light.brightness = 65
+2026-12-28 12:54:32,662 INFO devices: light.brightness = 64
+2026-12-28 12:54:32,671 INFO devices: light.brightness = 61
+2026-12-28 12:54:32,671 INFO devices: light.brightness = 56
+2026-12-28 12:54:32,671 INFO devices: light.brightness = 53
+2026-12-28 12:54:32,692 INFO devices: light.brightness = 51
+2026-12-28 12:54:32,692 INFO devices: light.brightness = 48
+2026-12-28 12:54:32,692 INFO devices: light.brightness = 44
+2026-12-28 12:54:32,702 INFO devices: light.brightness = 42
+2026-12-28 12:54:32,728 INFO devices: light.brightness = 39
+2026-12-28 12:54:32,728 INFO devices: light.brightness = 36
+2026-12-28 12:54:32,728 INFO devices: light.brightness = 34
+2026-12-28 12:54:32,735 INFO devices: light.brightness = 31
+2026-12-28 12:54:32,744 INFO devices: light.brightness = 30
+2026-12-28 12:54:32,744 INFO devices: light.brightness = 28
+2026-12-28 12:54:32,759 INFO devices: light.brightness = 27
+2026-12-28 12:54:32,774 INFO devices: light.brightness = 26
+2026-12-28 12:54:32,776 INFO devices: light.brightness = 25
+2026-12-28 12:54:32,782 INFO devices: light.brightness = 24
+2026-12-28 12:54:32,795 INFO devices: light.brightness = 23
+2026-12-28 12:54:32,826 INFO devices: light.brightness = 22
+2026-12-28 12:54:32,961 INFO devices: light.brightness = 23
+2026-12-28 12:54:32,985 INFO devices: light.brightness = 24
+2026-12-28 12:54:33,008 INFO devices: light.brightness = 25
+2026-12-28 12:54:33,010 INFO devices: light.brightness = 26
+2026-12-28 12:54:33,804 INFO devices: light.on = False
+2026-12-28 12:55:15,277 INFO data: Đã cập nhật dữ liệu: {'temperature': 31.1, 'humidity': 48.0, 'wind': 5.2, 'pm25': 30.5}
+2026-12-28 12:56:52,431 INFO data: Đã cập nhật dữ liệu: {'temperature': 31.1, 'humidity': 48.0, 'wind': 5.2, 'pm25': 30.5}
+2026-12-28 12:57:12,597 INFO data: Đã cập nhật dữ liệu: {'temperature': 31.1, 'humidity': 48.0, 'wind': 5.2, 'pm25': 30.5}
+2026-12-28 12:57:14,908 INFO devices: fan.speed = 2
+2026-12-28 12:57:17,509 INFO devices: heater.setpoint = 31
+2026-12-28 12:57:17,678 INFO devices: heater.setpoint = 32
+2026-12-28 12:57:17,813 INFO devices: heater.setpoint = 33
+2026-12-28 12:57:18,092 INFO devices: heater.setpoint = 32
+2026-12-28 12:57:18,248 INFO devices: heater.setpoint = 31
+2026-12-28 12:57:18,391 INFO devices: heater.setpoint = 30
+2026-12-28 12:58:51,669 INFO devices: fan.on = True
+2026-12-28 12:58:52,119 INFO devices: fan.on = False
+2026-12-28 12:58:52,891 INFO devices: light.on = True
+2026-12-28 12:58:54,310 INFO devices: light.on = False
+2026-12-28 12:58:54,667 INFO devices: light.on = True
+2026-12-28 12:58:54,778 INFO data: Đã cập nhật dữ liệu: {'temperature': 31.1, 'humidity': 48.0, 'wind': 5.2, 'pm25': 30.5}
+2026-12-28 12:58:55,112 INFO devices: light.on = False
+2026-12-28 12:58:55,342 INFO devices: light.on = True
+2026-12-28 12:58:55,711 INFO devices: light.on = False
+2026-12-28 13:00:55,268 INFO data: Đã cập nhật dữ liệu: {'temperature': 31.3, 'humidity': 48.0, 'wind': 5.0, 'pm25': 33.5}
+2026-12-30 12:24:59,502 INFO data: Đã cập nhật dữ liệu: {'temperature': 33.4, 'humidity': 44.0, 'wind': 3.2, 'pm25': 32.0}
+2026-12-30 12:24:59,519 INFO data: Đã cập nhật dữ liệu: {'temperature': 33.4, 'humidity': 44.0, 'wind': 3.2, 'pm25': 32.0}
+2026-12-30 12:34:40,668 INFO ai: temperature: MAE=0.67 RMSE=0.86 baseline=2.42
+2026-12-30 12:34:40,683 INFO ai: humidity: MAE=4.91 RMSE=6.61 baseline=10.81
+2026-12-30 12:34:40,691 INFO ai: pm25: MAE=6.34 RMSE=9.94 baseline=7.99
+2026-12-30 16:27:03,357 INFO data: Đã cập nhật dữ liệu: {'temperature': 32.5, 'humidity': 47.0, 'wind': 3.6, 'pm25': 35.6}
+2026-12-30 16:27:07,528 INFO ai: temperature: MAE=0.67 RMSE=0.86 baseline=2.42
+2026-12-30 16:27:07,538 INFO ai: humidity: MAE=4.91 RMSE=6.61 baseline=10.81
+2026-12-30 16:27:07,548 INFO ai: pm25: MAE=6.34 RMSE=9.94 baseline=7.99
